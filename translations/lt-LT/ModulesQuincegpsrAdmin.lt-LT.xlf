@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="lt-LT" datatype="plaintext" original="ModulesQuincegpsrAdmin">
+    <body>
+      <trans-unit id="quince.gpsr.flash.code_and_name">
+        <source>A company needs at least a code and a name.</source>
+        <target>Įmonei reikia bent kodo ir pavadinimo.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.no_electronic_address">
+        <source>Saved without an electronic address. GPSR requires an email or a contact form address for every company shown to customers.</source>
+        <target>Išsaugota be elektroninio adreso. GPSR reikalauja el. pašto arba kontaktų formos adreso kiekvienai klientams rodomai įmonei.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.saved">
+        <source>Saved.</source>
+        <target>Išsaugota.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.save_failed">
+        <source>Could not save the company.</source>
+        <target>Nepavyko išsaugoti įmonės.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Netinkamas saugos raktas, bandykite dar kartą.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.invalid_address">
+        <source>An invalid email or contact form address was not saved. The contact form address must start with http:// or https://.</source>
+        <target>Netinkamas el. pašto arba kontaktų formos adresas neišsaugotas. Kontaktų formos adresas turi prasidėti http:// arba https://.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.delete_used">
+        <source>This company is used by %products% products and %brands% brands. Deleting it takes the responsible operator off every one of those product pages. Retiring it instead keeps the data where it already is.</source>
+        <target>Šią įmonę naudoja prekės (%products%) ir prekės ženklai (%brands%). Ją ištrynus, atsakingas ekonominės veiklos vykdytojas dings iš visų tų prekių puslapių. Jei vietoj to ją išimsite iš naudojimo, duomenys liks ten, kur jau yra.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.deleted">
+        <source>Company deleted.</source>
+        <target>Įmonė ištrinta.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.used_by">
+        <source>Used by %products% products and %brands% brands. Every change here reaches their product pages.</source>
+        <target>Naudoja prekės (%products%) ir prekės ženklai (%brands%). Kiekvienas pakeitimas čia pasiekia jų prekių puslapius.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.delete_warning">
+        <source>Deleting takes the responsible operator off all of them. Retiring keeps the data where it already is.</source>
+        <target>Ištrynus atsakingas ekonominės veiklos vykdytojas dings iš visų jų. Išėmus iš naudojimo duomenys lieka ten, kur jau yra.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.intro">
+        <source>These data reach the customer on the product page of every product that points to this company. GPSR requires the name, the postal address and an electronic address.</source>
+        <target>Šiuos duomenis klientas mato kiekvienos prekės, kuri nurodo šią įmonę, puslapyje. GPSR reikalauja pavadinimo, pašto adreso ir elektroninio adreso.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.new">
+        <source>New company</source>
+        <target>Nauja įmonė</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.source">
+        <source>Came from: %source%</source>
+        <target>Šaltinis: %source%</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.new_desc">
+        <source>Manufacturer, importer, authorised representative or fulfilment service provider.</source>
+        <target>Gamintojas, importuotojas, įgaliotasis atstovas arba užsakymų įvykdymo paslaugų teikėjas.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.code">
+        <source>Code</source>
+        <target>Kodas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.code_hint_edit">
+        <source>The code stays with the company for good: uploads from outside find it by this value.</source>
+        <target>Kodas lieka su įmone visam laikui: iš išorės įkeliami duomenys ją randa pagal šią reikšmę.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.code_hint_new">
+        <source>Identifies the company when data is uploaded from outside. It never changes, even when the name or the address does.</source>
+        <target>Identifikuoja įmonę, kai duomenys įkeliami iš išorės. Niekada nesikeičia, net kai pasikeičia pavadinimas ar adresas.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.trade_name">
+        <source>Name or trade mark</source>
+        <target>Pavadinimas arba prekių ženklas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.trade_name_hint">
+        <source>What the customer sees on the product page.</source>
+        <target>Tai, ką klientas mato prekės puslapyje.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.legal_name">
+        <source>Registered name</source>
+        <target>Registruotas pavadinimas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.legal_name_hint">
+        <source>Only when it differs from the name above.</source>
+        <target>Tik jei skiriasi nuo pavadinimo aukščiau.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.tax_id">
+        <source>Tax number</source>
+        <target>Mokesčių mokėtojo kodas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.street">
+        <source>Street and number</source>
+        <target>Gatvė ir numeris</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.postcode_city">
+        <source>Postcode and city</source>
+        <target>Pašto kodas ir miestas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.country">
+        <source>Country</source>
+        <target>Šalis</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.country_hint">
+        <source>Two letters, as in DE or PL. A manufacturer based in the EU is the responsible operator by itself.</source>
+        <target>Dvi raidės, pvz., DE arba PL. ES įsisteigęs gamintojas pats yra atsakingas ekonominės veiklos vykdytojas.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.email">
+        <source>Email</source>
+        <target>El. paštas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.email_hint">
+        <source>Required by GPSR. A contact form address below does the same job.</source>
+        <target>Privaloma pagal GPSR. Toliau nurodytas kontaktų formos adresas atlieka tą pačią funkciją.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.contact_url">
+        <source>Contact form address</source>
+        <target>Kontaktų formos adresas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.phone">
+        <source>Phone</source>
+        <target>Telefonas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.roles">
+        <source>Roles</source>
+        <target>Vaidmenys</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.roles_hint">
+        <source>A distributor can never be the responsible operator: selling goods already placed on the EU market does not make anyone one.</source>
+        <target>Platintojas niekada negali būti atsakingas ekonominės veiklos vykdytojas: jau ES rinkai pateiktų prekių pardavimas nė vieno juo nepadaro.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.retired">
+        <source>Retired, do not offer in new assignments</source>
+        <target>Išimta iš naudojimo, nesiūlyti naujiems priskyrimams</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.actions_info">
+        <source>Products and brands point to this company by its code.</source>
+        <target>Prekės ir prekės ženklai nurodo šią įmonę pagal jos kodą.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.back_to_list">
+        <source>Back to the list</source>
+        <target>Atgal į sąrašą</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.delete_anyway">
+        <source>Delete anyway</source>
+        <target>Vis tiek ištrinti</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.delete">
+        <source>Delete</source>
+        <target>Ištrinti</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.save">
+        <source>Save</source>
+        <target>Išsaugoti</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.intro">
+        <source>Companies shown to customers under the General Product Safety Regulation: manufacturers, importers, authorised representatives. A product takes its company from its brand, unless it names its own.</source>
+        <target>Įmonės, rodomos klientams pagal Bendrosios gaminių saugos reglamentą: gamintojai, importuotojai, įgaliotieji atstovai. Prekė įmonę paveldi iš savo prekės ženklo, nebent nurodo savo.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.title">
+        <source>Company register</source>
+        <target>Įmonių registras</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.last_upload">
+        <source>Last upload: %date%</source>
+        <target>Paskutinis įkėlimas: %date%</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.desc">
+        <source>Entered in the shop or uploaded by an outside tool.</source>
+        <target>Įvesta parduotuvėje arba įkelta išoriniu įrankiu.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.search">
+        <source>Name, code or city</source>
+        <target>Pavadinimas, kodas arba miestas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.add">
+        <source>Add company</source>
+        <target>Pridėti įmonę</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.no_match">
+        <source>No company matches “%phrase%”.</source>
+        <target>Įmonių, atitinkančių „%phrase%“, nėra.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.empty">
+        <source>No company yet. Add the manufacturer or importer here, then point products or brands at it.</source>
+        <target>Įmonių dar nėra. Pridėkite čia gamintoją arba importuotoją, tada nurodykite jį prekėse arba prekės ženkluose.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.col.company">
+        <source>Company</source>
+        <target>Įmonė</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.col.address">
+        <source>Address</source>
+        <target>Adresas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.col.electronic">
+        <source>Electronic address</source>
+        <target>Elektroninis adresas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.manual">
+        <source>entered in the shop</source>
+        <target>įvesta parduotuvėje</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.retired">
+        <source>retired</source>
+        <target>išimta iš naudojimo</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.no_role">
+        <source>No role</source>
+        <target>Vaidmens nėra</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.missing">
+        <source>Missing</source>
+        <target>Trūksta</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.edit">
+        <source>Edit</source>
+        <target>Redaguoti</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.pages">
+        <source>Page %page% of %pages% · %total% companies</source>
+        <target>Puslapis %page% iš %pages% · įmonių: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.pager.back">
+        <source>Back</source>
+        <target>Atgal</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.pager.next">
+        <source>Next</source>
+        <target>Toliau</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_operator">
+        <source>No company at all</source>
+        <target>Nėra jokios įmonės</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_eu_operator">
+        <source>Manufacturer outside the EU and no responsible operator named</source>
+        <target>Gamintojas ne ES ir nenurodytas atsakingas ekonominės veiklos vykdytojas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_name">
+        <source>Company without a name</source>
+        <target>Įmonė be pavadinimo</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_address">
+        <source>Company without a full postal address</source>
+        <target>Įmonė be pilno pašto adreso</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_contact">
+        <source>Company without an email or a contact form address</source>
+        <target>Įmonė be el. pašto ir kontaktų formos adreso</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.selected_incomplete">
+        <source>%incomplete% of %checked% selected products cannot show everything the General Product Safety Regulation asks for.</source>
+        <target>%incomplete% iš %checked% pasirinktų prekių negali parodyti visko, ko reikalauja Bendrosios gaminių saugos reglamentas.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.selected_complete">
+        <source>All %checked% selected products show a responsible operator with a full address and an electronic address.</source>
+        <target>Visos pasirinktos prekės (%checked%) rodo atsakingą ekonominės veiklos vykdytoją su pilnu adresu ir elektroniniu adresu.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.shop_incomplete">
+        <source>%incomplete% of %checked% products on sale in %shop% cannot show everything the General Product Safety Regulation asks for.</source>
+        <target>%incomplete% iš %checked% parduotuvėje %shop% parduodamų prekių negali parodyti visko, ko reikalauja Bendrosios gaminių saugos reglamentas.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.shop_complete">
+        <source>All %checked% products on sale in %shop% show a responsible operator with a full address and an electronic address.</source>
+        <target>Visos parduotuvėje %shop% parduodamos prekės (%checked%) rodo atsakingą ekonominės veiklos vykdytoją su pilnu adresu ir elektroniniu adresu.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.inactive_note">
+        <source>Products switched off are left out: they are not on offer, so article 19 does not apply to them.</source>
+        <target>Išjungtos prekės neįtraukiamos: jos nesiūlomos, todėl 19 straipsnis joms netaikomas.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.title">
+        <source>Products without GPSR data</source>
+        <target>Prekės be GPSR duomenų</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.desc">
+        <source>A missing safety text is not counted here: warnings belong to products that have them.</source>
+        <target>Trūkstamas saugos tekstas čia neskaičiuojamas: įspėjimai skirti tik prekėms, kurios jų turi.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.any_category">
+        <source>Any category</source>
+        <target>Bet kuri kategorija</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.any_brand">
+        <source>Any brand</source>
+        <target>Bet kuris prekės ženklas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.search">
+        <source>Name or reference</source>
+        <target>Pavadinimas arba kodas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.clear">
+        <source>Clear</source>
+        <target>Išvalyti</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.nothing">
+        <source>Nothing to fix here.</source>
+        <target>Čia nėra ką taisyti.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.col.product">
+        <source>Product</source>
+        <target>Prekė</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.col.manufacturer">
+        <source>Manufacturer</source>
+        <target>Gamintojas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.col.responsible">
+        <source>Responsible operator</source>
+        <target>Atsakingas ekonominės veiklos vykdytojas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.col.missing">
+        <source>What is missing</source>
+        <target>Ko trūksta</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.from_brand">
+        <source>set on the brand</source>
+        <target>nustatyta prekės ženkle</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.from_product">
+        <source>set on the product</source>
+        <target>nustatyta prekėje</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.open_product">
+        <source>Open product</source>
+        <target>Atidaryti prekę</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.pages">
+        <source>Page %page% of %pages%</source>
+        <target>Puslapis %page% iš %pages%</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.name">
+        <source>Quince GPSR</source>
+        <target>Quince GPSR</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.desc">
+        <source>Product safety and the responsible economic operator on the product page, as the EU General Product Safety Regulation requires. Companies live in one register; products and brands point to them.</source>
+        <target>Prekės sauga ir atsakingas ekonominės veiklos vykdytojas prekės puslapyje, kaip reikalauja ES Bendrosios gaminių saugos reglamentas. Įmonės laikomos viename registre; prekės ir prekės ženklai jas nurodo.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.uninstall">
+        <source>Uninstalling deletes the company register, the safety texts and the assignments. Export them first if another tool does not hold them.</source>
+        <target>Pašalinus modulį ištrinamas įmonių registras, saugos tekstai ir priskyrimai. Pirmiausia juos eksportuokite, jei jų neturi kitas įrankis.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.label">
+        <source>Product safety</source>
+        <target>Prekių sauga</target>
+      </trans-unit>
+      <!-- Role z Gpsr/Roles.php i zakładki z Ui/PanelNavigation.php: tłumaczone przez zmienną. -->
+      <trans-unit id="quince.gpsr.role.importer">
+        <source>Importer</source>
+        <target>Importer</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.role.authorised_representative">
+        <source>Authorised representative</source>
+        <target>Įgaliotasis atstovas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.role.fulfilment_service_provider">
+        <source>Fulfilment service provider</source>
+        <target>Užsakymų įvykdymo paslaugų teikėjas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.role.distributor">
+        <source>Distributor</source>
+        <target>Platintojas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.nav.products">
+        <source>Products without data</source>
+        <target>Prekės be duomenų</target>
+      </trans-unit>
+      <!-- Dodatkowe pola na karcie produktu i marki (quince_gpsr.php, Form/OrganizationChoiceType.php). -->
+      <trans-unit id="quince.gpsr.field.safety">
+        <source>Safety information</source>
+        <target>Saugos informacija</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.safety_desc">
+        <source>Warnings and safety information shown to the customer before the purchase. Required by the General Product Safety Regulation.</source>
+        <target>Įspėjimai ir saugos informacija, kurią klientas mato prieš pirkdamas. Privaloma pagal Bendrosios gaminių saugos reglamentą.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.manufacturer_override">
+        <source>Manufacturer (override)</source>
+        <target>Gamintojas (kitas nei prekės ženkle)</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.manufacturer_override_desc">
+        <source>Code of a company from the GPSR register. Empty means the brand decides.</source>
+        <target>Įmonės kodas iš GPSR registro. Tuščias laukas reiškia, kad sprendžia prekės ženklas.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.responsible_override">
+        <source>Responsible operator (override)</source>
+        <target>Atsakingas ekonominės veiklos vykdytojas (kitas nei prekės ženkle)</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.responsible_override_desc">
+        <source>Code of a company from the GPSR register. Empty means the brand decides, and a manufacturer based in the EU takes the role itself.</source>
+        <target>Įmonės kodas iš GPSR registro. Tuščias laukas reiškia, kad sprendžia prekės ženklas, o ES įsisteigęs gamintojas šį vaidmenį atlieka pats.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.brand_manufacturer">
+        <source>Manufacturer for GPSR</source>
+        <target>Gamintojas pagal GPSR</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.brand_responsible">
+        <source>Responsible operator for GPSR</source>
+        <target>Atsakingas ekonominės veiklos vykdytojas pagal GPSR</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.brand_desc">
+        <source>Code of a company from the GPSR register. Products of this brand inherit it.</source>
+        <target>Įmonės kodas iš GPSR registro. Šio prekės ženklo prekės jį paveldi.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.not_set">
+        <source>Not set</source>
+        <target>Nenustatyta</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.inherit">
+        <source>Inherit from the brand</source>
+        <target>Paveldėti iš prekės ženklo</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.nav">
+        <source>Support</source>
+        <target>Pagalba</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.kofi_title">
+        <source>Support Quince</source>
+        <target>Paremkite Quince</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.kofi_text">
+        <source>Quince modules are free. If they are useful to you, support their development on Ko-fi.</source>
+        <target>Quince moduliai nemokami. Jei jie Jums naudingi, paremkite jų kūrimą per Ko-fi.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.kofi_button">
+        <source>Support on Ko-fi</source>
+        <target>Paremti per Ko-fi</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.module_sub">
+        <source>You use %module% in your shop. Help us develop it.</source>
+        <target>Savo parduotuvėje naudojate %module%. Padėkite mums jį tobulinti.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.module_text">
+        <source>Report a bug, describe what your shop is missing or share a remark on the module page on GitHub. %module% is part of Quince Project, a set of free modules for PrestaShop.</source>
+        <target>Praneškite apie klaidą, aprašykite, ko trūksta Jūsų parduotuvėje, arba pasidalykite pastaba modulio puslapyje GitHub. %module% yra Quince Project – nemokamų PrestaShop modulių rinkinio – dalis.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.bug">
+        <source>Report a bug</source>
+        <target>Pranešti apie klaidą</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.bug_text">
+        <source>Say what happened and how to repeat it. Give the versions of PrestaShop and the module.</source>
+        <target>Parašykite, kas nutiko ir kaip tai pakartoti. Nurodykite PrestaShop ir modulio versijas.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.change">
+        <source>Suggest a change</source>
+        <target>Pasiūlyti pakeitimą</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.change_text">
+        <source>Describe what you need and in what situation in your shop.</source>
+        <target>Aprašykite, ko Jums reikia ir kokioje situacijoje Jūsų parduotuvėje.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.remark">
+        <source>Share a remark</source>
+        <target>Pasidalyti pastaba</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.remark_text">
+        <source>What is unclear in the panel or in the module description.</source>
+        <target>Kas neaišku skydelyje arba modulio aprašyme.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.report_github">
+        <source>Report on GitHub</source>
+        <target>Pranešti GitHub</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.project_site">
+        <source>Project website</source>
+        <target>Projekto svetainė</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

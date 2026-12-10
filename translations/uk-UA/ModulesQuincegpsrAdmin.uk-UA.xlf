@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="uk-UA" datatype="plaintext" original="ModulesQuincegpsrAdmin">
+    <body>
+      <trans-unit id="quince.gpsr.flash.code_and_name">
+        <source>A company needs at least a code and a name.</source>
+        <target>Компанія повинна мати щонайменше код і назву.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.no_electronic_address">
+        <source>Saved without an electronic address. GPSR requires an email or a contact form address for every company shown to customers.</source>
+        <target>Збережено без електронної адреси. GPSR вимагає адреси електронної пошти або адреси контактної форми для кожної компанії, яку показують клієнтам.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.saved">
+        <source>Saved.</source>
+        <target>Збережено.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.save_failed">
+        <source>Could not save the company.</source>
+        <target>Не вдалося зберегти компанію.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Недійсний маркер безпеки, спробуйте ще раз.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.invalid_address">
+        <source>An invalid email or contact form address was not saved. The contact form address must start with http:// or https://.</source>
+        <target>Неправильну адресу електронної пошти або контактної форми не збережено. Адреса контактної форми має починатися з http:// або https://.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.delete_used">
+        <source>This company is used by %products% products and %brands% brands. Deleting it takes the responsible operator off every one of those product pages. Retiring it instead keeps the data where it already is.</source>
+        <target>На цю компанію посилаються товари (%products%) і бренди (%brands%). Її видалення прибере відповідального суб’єкта господарювання зі сторінок усіх цих товарів. Якщо натомість вивести її з ужитку, дані залишаться там, де вони є.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.deleted">
+        <source>Company deleted.</source>
+        <target>Компанію видалено.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.used_by">
+        <source>Used by %products% products and %brands% brands. Every change here reaches their product pages.</source>
+        <target>На цю компанію посилаються товари (%products%) і бренди (%brands%). Кожна зміна тут потрапляє на сторінки цих товарів.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.delete_warning">
+        <source>Deleting takes the responsible operator off all of them. Retiring keeps the data where it already is.</source>
+        <target>Видалення прибере відповідального суб’єкта господарювання з усіх цих сторінок. Виведення з ужитку залишає дані там, де вони є.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.intro">
+        <source>These data reach the customer on the product page of every product that points to this company. GPSR requires the name, the postal address and an electronic address.</source>
+        <target>Ці дані бачить клієнт на сторінці кожного товару, що посилається на цю компанію. GPSR вимагає назви, поштової адреси та електронної адреси.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.new">
+        <source>New company</source>
+        <target>Нова компанія</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.source">
+        <source>Came from: %source%</source>
+        <target>Джерело: %source%</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.new_desc">
+        <source>Manufacturer, importer, authorised representative or fulfilment service provider.</source>
+        <target>Виробник, імпортер, уповноважений представник або постачальник послуг із виконання замовлень.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.code">
+        <source>Code</source>
+        <target>Код</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.code_hint_edit">
+        <source>The code stays with the company for good: uploads from outside find it by this value.</source>
+        <target>Код закріплений за компанією назавжди: дані, що завантажуються ззовні, знаходять її за цим значенням.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.code_hint_new">
+        <source>Identifies the company when data is uploaded from outside. It never changes, even when the name or the address does.</source>
+        <target>Ідентифікує компанію, коли дані завантажуються ззовні. Ніколи не змінюється, навіть коли змінюється назва чи адреса.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.trade_name">
+        <source>Name or trade mark</source>
+        <target>Назва або торговельна марка</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.trade_name_hint">
+        <source>What the customer sees on the product page.</source>
+        <target>Це бачить клієнт на сторінці товару.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.legal_name">
+        <source>Registered name</source>
+        <target>Зареєстроване найменування</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.legal_name_hint">
+        <source>Only when it differs from the name above.</source>
+        <target>Лише якщо відрізняється від назви вище.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.tax_id">
+        <source>Tax number</source>
+        <target>Податковий номер</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.street">
+        <source>Street and number</source>
+        <target>Вулиця та номер будинку</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.postcode_city">
+        <source>Postcode and city</source>
+        <target>Поштовий індекс і населений пункт</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.country">
+        <source>Country</source>
+        <target>Країна</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.country_hint">
+        <source>Two letters, as in DE or PL. A manufacturer based in the EU is the responsible operator by itself.</source>
+        <target>Дві літери, як-от DE або PL. Виробник, що має місцезнаходження в ЄС, сам є відповідальним суб’єктом господарювання.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.email">
+        <source>Email</source>
+        <target>Електронна пошта</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.email_hint">
+        <source>Required by GPSR. A contact form address below does the same job.</source>
+        <target>Вимагається GPSR. Адреса контактної форми нижче виконує ту саму функцію.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.contact_url">
+        <source>Contact form address</source>
+        <target>Адреса контактної форми</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.phone">
+        <source>Phone</source>
+        <target>Телефон</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.roles">
+        <source>Roles</source>
+        <target>Ролі</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.roles_hint">
+        <source>A distributor can never be the responsible operator: selling goods already placed on the EU market does not make anyone one.</source>
+        <target>Дистриб’ютор ніколи не може бути відповідальним суб’єктом господарювання: продаж товару, уже введеного в обіг на ринку ЄС, нікого ним не робить.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.retired">
+        <source>Retired, do not offer in new assignments</source>
+        <target>Виведена з ужитку, не пропонувати для нових призначень</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.actions_info">
+        <source>Products and brands point to this company by its code.</source>
+        <target>Товари та бренди посилаються на цю компанію за її кодом.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.back_to_list">
+        <source>Back to the list</source>
+        <target>Назад до списку</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.delete_anyway">
+        <source>Delete anyway</source>
+        <target>Усе одно видалити</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.delete">
+        <source>Delete</source>
+        <target>Видалити</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.save">
+        <source>Save</source>
+        <target>Зберегти</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.intro">
+        <source>Companies shown to customers under the General Product Safety Regulation: manufacturers, importers, authorised representatives. A product takes its company from its brand, unless it names its own.</source>
+        <target>Компанії, які показуються клієнтам відповідно до Регламенту про загальну безпечність продукції: виробники, імпортери, уповноважені представники. Товар бере компанію від свого бренду, якщо не вказує власну.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.title">
+        <source>Company register</source>
+        <target>Реєстр компаній</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.last_upload">
+        <source>Last upload: %date%</source>
+        <target>Останнє завантаження: %date%</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.desc">
+        <source>Entered in the shop or uploaded by an outside tool.</source>
+        <target>Внесено в магазині або завантажено зовнішнім інструментом.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.search">
+        <source>Name, code or city</source>
+        <target>Назва, код або населений пункт</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.add">
+        <source>Add company</source>
+        <target>Додати компанію</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.no_match">
+        <source>No company matches “%phrase%”.</source>
+        <target>Жодна компанія не відповідає запиту «%phrase%».</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.empty">
+        <source>No company yet. Add the manufacturer or importer here, then point products or brands at it.</source>
+        <target>Компаній ще немає. Додайте тут виробника або імпортера, а потім вкажіть його в товарах чи брендах.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.col.company">
+        <source>Company</source>
+        <target>Компанія</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.col.address">
+        <source>Address</source>
+        <target>Адреса</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.col.electronic">
+        <source>Electronic address</source>
+        <target>Електронна адреса</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.manual">
+        <source>entered in the shop</source>
+        <target>внесено в магазині</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.retired">
+        <source>retired</source>
+        <target>виведена з ужитку</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.no_role">
+        <source>No role</source>
+        <target>Немає ролі</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.missing">
+        <source>Missing</source>
+        <target>Відсутнє</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.edit">
+        <source>Edit</source>
+        <target>Редагувати</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.pages">
+        <source>Page %page% of %pages% · %total% companies</source>
+        <target>Сторінка %page% з %pages% · компаній: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.pager.back">
+        <source>Back</source>
+        <target>Назад</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.pager.next">
+        <source>Next</source>
+        <target>Далі</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_operator">
+        <source>No company at all</source>
+        <target>Немає жодної компанії</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_eu_operator">
+        <source>Manufacturer outside the EU and no responsible operator named</source>
+        <target>Виробник поза ЄС і не вказано відповідального суб’єкта господарювання</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_name">
+        <source>Company without a name</source>
+        <target>Компанія без назви</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_address">
+        <source>Company without a full postal address</source>
+        <target>Компанія без повної поштової адреси</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_contact">
+        <source>Company without an email or a contact form address</source>
+        <target>Компанія без адреси електронної пошти та адреси контактної форми</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.selected_incomplete">
+        <source>%incomplete% of %checked% selected products cannot show everything the General Product Safety Regulation asks for.</source>
+        <target>Вибрані товари, які не можуть показати всього, чого вимагає Регламент про загальну безпечність продукції: %incomplete% з %checked%.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.selected_complete">
+        <source>All %checked% selected products show a responsible operator with a full address and an electronic address.</source>
+        <target>Усі вибрані товари (%checked%) показують відповідального суб’єкта господарювання з повною адресою та електронною адресою.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.shop_incomplete">
+        <source>%incomplete% of %checked% products on sale in %shop% cannot show everything the General Product Safety Regulation asks for.</source>
+        <target>Товари в продажу в магазині %shop%, які не можуть показати всього, чого вимагає Регламент про загальну безпечність продукції: %incomplete% з %checked%.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.shop_complete">
+        <source>All %checked% products on sale in %shop% show a responsible operator with a full address and an electronic address.</source>
+        <target>Усі товари в продажу в магазині %shop% (%checked%) показують відповідального суб’єкта господарювання з повною адресою та електронною адресою.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.inactive_note">
+        <source>Products switched off are left out: they are not on offer, so article 19 does not apply to them.</source>
+        <target>Вимкнені товари не враховуються: їх немає в пропозиції, тож стаття 19 на них не поширюється.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.title">
+        <source>Products without GPSR data</source>
+        <target>Товари без даних GPSR</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.desc">
+        <source>A missing safety text is not counted here: warnings belong to products that have them.</source>
+        <target>Відсутність тексту про безпеку тут не враховується: попередження стосуються лише тих товарів, які їх мають.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.any_category">
+        <source>Any category</source>
+        <target>Будь-яка категорія</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.any_brand">
+        <source>Any brand</source>
+        <target>Будь-який бренд</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.search">
+        <source>Name or reference</source>
+        <target>Назва або артикул</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.clear">
+        <source>Clear</source>
+        <target>Очистити</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.nothing">
+        <source>Nothing to fix here.</source>
+        <target>Тут нічого виправляти.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.col.product">
+        <source>Product</source>
+        <target>Товар</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.col.manufacturer">
+        <source>Manufacturer</source>
+        <target>Виробник</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.col.responsible">
+        <source>Responsible operator</source>
+        <target>Відповідальний суб’єкт господарювання</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.col.missing">
+        <source>What is missing</source>
+        <target>Чого бракує</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.from_brand">
+        <source>set on the brand</source>
+        <target>задано в бренді</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.from_product">
+        <source>set on the product</source>
+        <target>задано в товарі</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.open_product">
+        <source>Open product</source>
+        <target>Відкрити товар</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.pages">
+        <source>Page %page% of %pages%</source>
+        <target>Сторінка %page% з %pages%</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.name">
+        <source>Quince GPSR</source>
+        <target>Quince GPSR</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.desc">
+        <source>Product safety and the responsible economic operator on the product page, as the EU General Product Safety Regulation requires. Companies live in one register; products and brands point to them.</source>
+        <target>Безпечність товару та відповідальний суб’єкт господарювання на сторінці товару, як вимагає Регламент ЄС про загальну безпечність продукції. Компанії зберігаються в одному реєстрі, а товари й бренди посилаються на них.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.uninstall">
+        <source>Uninstalling deletes the company register, the safety texts and the assignments. Export them first if another tool does not hold them.</source>
+        <target>Видалення модуля знищує реєстр компаній, тексти про безпеку та призначення. Спочатку експортуйте їх, якщо їх немає в іншому інструменті.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.label">
+        <source>Product safety</source>
+        <target>Безпечність продукції</target>
+      </trans-unit>
+      <!-- Role z Gpsr/Roles.php i zakładki z Ui/PanelNavigation.php: tłumaczone przez zmienną. -->
+      <trans-unit id="quince.gpsr.role.importer">
+        <source>Importer</source>
+        <target>Importer</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.role.authorised_representative">
+        <source>Authorised representative</source>
+        <target>Уповноважений представник</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.role.fulfilment_service_provider">
+        <source>Fulfilment service provider</source>
+        <target>Постачальник послуг із виконання замовлень</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.role.distributor">
+        <source>Distributor</source>
+        <target>Дистриб’ютор</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.nav.products">
+        <source>Products without data</source>
+        <target>Товари без даних</target>
+      </trans-unit>
+      <!-- Dodatkowe pola na karcie produktu i marki (quince_gpsr.php, Form/OrganizationChoiceType.php). -->
+      <trans-unit id="quince.gpsr.field.safety">
+        <source>Safety information</source>
+        <target>Інформація про безпеку</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.safety_desc">
+        <source>Warnings and safety information shown to the customer before the purchase. Required by the General Product Safety Regulation.</source>
+        <target>Попередження та інформація про безпеку, які клієнт бачить перед покупкою. Вимагається Регламентом про загальну безпечність продукції.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.manufacturer_override">
+        <source>Manufacturer (override)</source>
+        <target>Виробник (інший, ніж у бренді)</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.manufacturer_override_desc">
+        <source>Code of a company from the GPSR register. Empty means the brand decides.</source>
+        <target>Код компанії з реєстру GPSR. Порожнє поле означає, що вирішує бренд.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.responsible_override">
+        <source>Responsible operator (override)</source>
+        <target>Відповідальний суб’єкт господарювання (інший, ніж у бренді)</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.responsible_override_desc">
+        <source>Code of a company from the GPSR register. Empty means the brand decides, and a manufacturer based in the EU takes the role itself.</source>
+        <target>Код компанії з реєстру GPSR. Порожнє поле означає, що вирішує бренд, а виробник, що має місцезнаходження в ЄС, сам виконує цю роль.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.brand_manufacturer">
+        <source>Manufacturer for GPSR</source>
+        <target>Виробник для GPSR</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.brand_responsible">
+        <source>Responsible operator for GPSR</source>
+        <target>Відповідальний суб’єкт господарювання для GPSR</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.brand_desc">
+        <source>Code of a company from the GPSR register. Products of this brand inherit it.</source>
+        <target>Код компанії з реєстру GPSR. Товари цього бренду успадковують його.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.not_set">
+        <source>Not set</source>
+        <target>Не задано</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.inherit">
+        <source>Inherit from the brand</source>
+        <target>Як у бренді</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.nav">
+        <source>Support</source>
+        <target>Підтримка</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.kofi_title">
+        <source>Support Quince</source>
+        <target>Підтримати Quince</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.kofi_text">
+        <source>Quince modules are free. If they are useful to you, support their development on Ko-fi.</source>
+        <target>Модулі Quince безкоштовні. Якщо вони вам корисні, підтримайте їх розвиток на Ko-fi.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.kofi_button">
+        <source>Support on Ko-fi</source>
+        <target>Підтримати на Ko-fi</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.module_sub">
+        <source>You use %module% in your shop. Help us develop it.</source>
+        <target>Ви використовуєте %module% у своєму магазині. Допоможіть нам його розвивати.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.module_text">
+        <source>Report a bug, describe what your shop is missing or share a remark on the module page on GitHub. %module% is part of Quince Project, a set of free modules for PrestaShop.</source>
+        <target>Повідомте про помилку, опишіть, чого бракує вашому магазину, або поділіться зауваженням на сторінці модуля на GitHub. %module% входить до Quince Project — набору безкоштовних модулів для PrestaShop.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.bug">
+        <source>Report a bug</source>
+        <target>Повідомити про помилку</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.bug_text">
+        <source>Say what happened and how to repeat it. Give the versions of PrestaShop and the module.</source>
+        <target>Напишіть, що сталося і як це повторити. Вкажіть версії PrestaShop і модуля.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.change">
+        <source>Suggest a change</source>
+        <target>Запропонувати зміну</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.change_text">
+        <source>Describe what you need and in what situation in your shop.</source>
+        <target>Опишіть, що вам потрібно і в якій ситуації у вашому магазині.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.remark">
+        <source>Share a remark</source>
+        <target>Поділитися зауваженням</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.remark_text">
+        <source>What is unclear in the panel or in the module description.</source>
+        <target>Що незрозуміло в панелі або в описі модуля.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.report_github">
+        <source>Report on GitHub</source>
+        <target>Повідомити на GitHub</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.project_site">
+        <source>Project website</source>
+        <target>Сайт проєкту</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

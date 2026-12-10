@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="sk-SK" datatype="plaintext" original="ModulesQuincegpsrAdmin">
+    <body>
+      <trans-unit id="quince.gpsr.flash.code_and_name">
+        <source>A company needs at least a code and a name.</source>
+        <target>Spoločnosť musí mať aspoň kód a názov.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.no_electronic_address">
+        <source>Saved without an electronic address. GPSR requires an email or a contact form address for every company shown to customers.</source>
+        <target>Uložené bez elektronickej adresy. GPSR vyžaduje e-mail alebo adresu kontaktného formulára pre každú spoločnosť zobrazovanú zákazníkom.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.saved">
+        <source>Saved.</source>
+        <target>Uložené.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.save_failed">
+        <source>Could not save the company.</source>
+        <target>Spoločnosť sa nepodarilo uložiť.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Neplatný bezpečnostný token, skúste to znova.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.invalid_address">
+        <source>An invalid email or contact form address was not saved. The contact form address must start with http:// or https://.</source>
+        <target>Neplatný e-mail alebo adresa kontaktného formulára sa neuložili. Adresa kontaktného formulára musí začínať na http:// alebo https://.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.delete_used">
+        <source>This company is used by %products% products and %brands% brands. Deleting it takes the responsible operator off every one of those product pages. Retiring it instead keeps the data where it already is.</source>
+        <target>Túto spoločnosť používajú produkty (%products%) a značky (%brands%). Jej odstránenie zruší zodpovednú osobu na stránkach všetkých týchto produktov. Vyradenie namiesto odstránenia ponechá údaje tam, kde už sú.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.deleted">
+        <source>Company deleted.</source>
+        <target>Spoločnosť bola odstránená.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.used_by">
+        <source>Used by %products% products and %brands% brands. Every change here reaches their product pages.</source>
+        <target>Používajú ju produkty (%products%) a značky (%brands%). Každá zmena tu sa prejaví na stránkach ich produktov.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.delete_warning">
+        <source>Deleting takes the responsible operator off all of them. Retiring keeps the data where it already is.</source>
+        <target>Odstránenie zruší zodpovednú osobu na všetkých z nich. Vyradenie ponechá údaje tam, kde už sú.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.intro">
+        <source>These data reach the customer on the product page of every product that points to this company. GPSR requires the name, the postal address and an electronic address.</source>
+        <target>Tieto údaje sa zákazníkovi zobrazia na stránke každého produktu, ktorý odkazuje na túto spoločnosť. GPSR vyžaduje názov, poštovú adresu a elektronickú adresu.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.new">
+        <source>New company</source>
+        <target>Nová spoločnosť</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.source">
+        <source>Came from: %source%</source>
+        <target>Zdroj: %source%</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.new_desc">
+        <source>Manufacturer, importer, authorised representative or fulfilment service provider.</source>
+        <target>Výrobca, dovozca, splnomocnený zástupca alebo poskytovateľ služieb plnenia objednávok.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.code">
+        <source>Code</source>
+        <target>Kód</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.code_hint_edit">
+        <source>The code stays with the company for good: uploads from outside find it by this value.</source>
+        <target>Kód zostáva pri spoločnosti natrvalo: údaje nahrávané zvonka ju podľa neho nájdu.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.code_hint_new">
+        <source>Identifies the company when data is uploaded from outside. It never changes, even when the name or the address does.</source>
+        <target>Identifikuje spoločnosť pri nahrávaní údajov zvonka. Nikdy sa nemení, ani keď sa zmení názov alebo adresa.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.trade_name">
+        <source>Name or trade mark</source>
+        <target>Názov alebo ochranná známka</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.trade_name_hint">
+        <source>What the customer sees on the product page.</source>
+        <target>To, čo zákazník vidí na stránke produktu.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.legal_name">
+        <source>Registered name</source>
+        <target>Registrovaný názov</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.legal_name_hint">
+        <source>Only when it differs from the name above.</source>
+        <target>Iba ak sa líši od názvu vyššie.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.tax_id">
+        <source>Tax number</source>
+        <target>Daňové číslo</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.street">
+        <source>Street and number</source>
+        <target>Ulica a číslo</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.postcode_city">
+        <source>Postcode and city</source>
+        <target>PSČ a obec</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.country">
+        <source>Country</source>
+        <target>Krajina</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.country_hint">
+        <source>Two letters, as in DE or PL. A manufacturer based in the EU is the responsible operator by itself.</source>
+        <target>Dve písmená, napríklad DE alebo PL. Výrobca so sídlom v EÚ je sám zodpovednou osobou.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.email">
+        <source>Email</source>
+        <target>E-mail</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.email_hint">
+        <source>Required by GPSR. A contact form address below does the same job.</source>
+        <target>Vyžaduje GPSR. Adresa kontaktného formulára nižšie splní rovnakú úlohu.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.contact_url">
+        <source>Contact form address</source>
+        <target>Adresa kontaktného formulára</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.phone">
+        <source>Phone</source>
+        <target>Telefón</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.roles">
+        <source>Roles</source>
+        <target>Roly</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.roles_hint">
+        <source>A distributor can never be the responsible operator: selling goods already placed on the EU market does not make anyone one.</source>
+        <target>Distribútor nikdy nemôže byť zodpovednou osobou: predaj tovaru, ktorý už bol uvedený na trh EÚ, z nikoho zodpovednú osobu nerobí.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.retired">
+        <source>Retired, do not offer in new assignments</source>
+        <target>Vyradená, neponúkať pri nových priradeniach</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.actions_info">
+        <source>Products and brands point to this company by its code.</source>
+        <target>Produkty a značky odkazujú na túto spoločnosť podľa jej kódu.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.back_to_list">
+        <source>Back to the list</source>
+        <target>Späť na zoznam</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.delete_anyway">
+        <source>Delete anyway</source>
+        <target>Napriek tomu odstrániť</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.delete">
+        <source>Delete</source>
+        <target>Odstrániť</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.save">
+        <source>Save</source>
+        <target>Uložiť</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.intro">
+        <source>Companies shown to customers under the General Product Safety Regulation: manufacturers, importers, authorised representatives. A product takes its company from its brand, unless it names its own.</source>
+        <target>Spoločnosti zobrazované zákazníkom podľa nariadenia o všeobecnej bezpečnosti výrobkov: výrobcovia, dovozcovia, splnomocnení zástupcovia. Produkt preberá spoločnosť zo svojej značky, pokiaľ neuvádza vlastnú.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.title">
+        <source>Company register</source>
+        <target>Register spoločností</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.last_upload">
+        <source>Last upload: %date%</source>
+        <target>Posledné nahratie: %date%</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.desc">
+        <source>Entered in the shop or uploaded by an outside tool.</source>
+        <target>Zadané v obchode alebo nahraté externým nástrojom.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.search">
+        <source>Name, code or city</source>
+        <target>Názov, kód alebo obec</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.add">
+        <source>Add company</source>
+        <target>Pridať spoločnosť</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.no_match">
+        <source>No company matches “%phrase%”.</source>
+        <target>Výrazu „%phrase%“ nezodpovedá žiadna spoločnosť.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.empty">
+        <source>No company yet. Add the manufacturer or importer here, then point products or brands at it.</source>
+        <target>Zatiaľ tu nie je žiadna spoločnosť. Pridajte sem výrobcu alebo dovozcu a potom ho priraďte produktom alebo značkám.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.col.company">
+        <source>Company</source>
+        <target>Spoločnosť</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.col.address">
+        <source>Address</source>
+        <target>Adresa</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.col.electronic">
+        <source>Electronic address</source>
+        <target>Elektronická adresa</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.manual">
+        <source>entered in the shop</source>
+        <target>zadaná v obchode</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.retired">
+        <source>retired</source>
+        <target>vyradená</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.no_role">
+        <source>No role</source>
+        <target>Bez roly</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.missing">
+        <source>Missing</source>
+        <target>Chýba</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.edit">
+        <source>Edit</source>
+        <target>Upraviť</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.pages">
+        <source>Page %page% of %pages% · %total% companies</source>
+        <target>Strana %page% z %pages% · spoločnosti: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.pager.back">
+        <source>Back</source>
+        <target>Späť</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.pager.next">
+        <source>Next</source>
+        <target>Ďalej</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_operator">
+        <source>No company at all</source>
+        <target>Žiadna spoločnosť</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_eu_operator">
+        <source>Manufacturer outside the EU and no responsible operator named</source>
+        <target>Výrobca mimo EÚ a nie je uvedená zodpovedná osoba</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_name">
+        <source>Company without a name</source>
+        <target>Spoločnosť bez názvu</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_address">
+        <source>Company without a full postal address</source>
+        <target>Spoločnosť bez úplnej poštovej adresy</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_contact">
+        <source>Company without an email or a contact form address</source>
+        <target>Spoločnosť bez e-mailu a bez adresy kontaktného formulára</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.selected_incomplete">
+        <source>%incomplete% of %checked% selected products cannot show everything the General Product Safety Regulation asks for.</source>
+        <target>Vybrané produkty, ktoré nemôžu zobraziť všetko, čo vyžaduje nariadenie o všeobecnej bezpečnosti výrobkov: %incomplete% z %checked%.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.selected_complete">
+        <source>All %checked% selected products show a responsible operator with a full address and an electronic address.</source>
+        <target>Všetky vybrané produkty (%checked%) zobrazujú zodpovednú osobu s úplnou adresou a elektronickou adresou.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.shop_incomplete">
+        <source>%incomplete% of %checked% products on sale in %shop% cannot show everything the General Product Safety Regulation asks for.</source>
+        <target>Produkty v predaji v obchode %shop%, ktoré nemôžu zobraziť všetko, čo vyžaduje nariadenie o všeobecnej bezpečnosti výrobkov: %incomplete% z %checked%.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.shop_complete">
+        <source>All %checked% products on sale in %shop% show a responsible operator with a full address and an electronic address.</source>
+        <target>Všetky produkty v predaji v obchode %shop% (%checked%) zobrazujú zodpovednú osobu s úplnou adresou a elektronickou adresou.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.inactive_note">
+        <source>Products switched off are left out: they are not on offer, so article 19 does not apply to them.</source>
+        <target>Vypnuté produkty sa vynechávajú: nie sú v ponuke, preto sa na ne článok 19 nevzťahuje.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.title">
+        <source>Products without GPSR data</source>
+        <target>Produkty bez údajov GPSR</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.desc">
+        <source>A missing safety text is not counted here: warnings belong to products that have them.</source>
+        <target>Chýbajúci text o bezpečnosti sa tu nepočíta: upozornenia sa týkajú iba produktov, ktoré ich majú.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.any_category">
+        <source>Any category</source>
+        <target>Ľubovoľná kategória</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.any_brand">
+        <source>Any brand</source>
+        <target>Ľubovoľná značka</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.search">
+        <source>Name or reference</source>
+        <target>Názov alebo kód</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.clear">
+        <source>Clear</source>
+        <target>Vymazať</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.nothing">
+        <source>Nothing to fix here.</source>
+        <target>Nie je tu čo opraviť.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.col.product">
+        <source>Product</source>
+        <target>Produkt</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.col.manufacturer">
+        <source>Manufacturer</source>
+        <target>Výrobca</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.col.responsible">
+        <source>Responsible operator</source>
+        <target>Zodpovedná osoba</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.col.missing">
+        <source>What is missing</source>
+        <target>Čo chýba</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.from_brand">
+        <source>set on the brand</source>
+        <target>nastavené v značke</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.from_product">
+        <source>set on the product</source>
+        <target>nastavené v produkte</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.open_product">
+        <source>Open product</source>
+        <target>Otvoriť produkt</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.pages">
+        <source>Page %page% of %pages%</source>
+        <target>Strana %page% z %pages%</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.name">
+        <source>Quince GPSR</source>
+        <target>Quince GPSR</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.desc">
+        <source>Product safety and the responsible economic operator on the product page, as the EU General Product Safety Regulation requires. Companies live in one register; products and brands point to them.</source>
+        <target>Bezpečnosť výrobku a zodpovedný hospodársky subjekt na stránke produktu, ako to vyžaduje nariadenie EÚ o všeobecnej bezpečnosti výrobkov. Spoločnosti sú v jednom registri, produkty a značky na ne odkazujú.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.uninstall">
+        <source>Uninstalling deletes the company register, the safety texts and the assignments. Export them first if another tool does not hold them.</source>
+        <target>Odinštalovanie odstráni register spoločností, texty o bezpečnosti a priradenia. Ak ich nemáte v inom nástroji, najprv ich exportujte.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.label">
+        <source>Product safety</source>
+        <target>Bezpečnosť výrobkov</target>
+      </trans-unit>
+      <!-- Role z Gpsr/Roles.php i zakładki z Ui/PanelNavigation.php: tłumaczone przez zmienną. -->
+      <trans-unit id="quince.gpsr.role.importer">
+        <source>Importer</source>
+        <target>Importer</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.role.authorised_representative">
+        <source>Authorised representative</source>
+        <target>Splnomocnený zástupca</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.role.fulfilment_service_provider">
+        <source>Fulfilment service provider</source>
+        <target>Poskytovateľ služieb plnenia objednávok</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.role.distributor">
+        <source>Distributor</source>
+        <target>Distribútor</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.nav.products">
+        <source>Products without data</source>
+        <target>Produkty bez údajov</target>
+      </trans-unit>
+      <!-- Dodatkowe pola na karcie produktu i marki (quince_gpsr.php, Form/OrganizationChoiceType.php). -->
+      <trans-unit id="quince.gpsr.field.safety">
+        <source>Safety information</source>
+        <target>Informácie o bezpečnosti</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.safety_desc">
+        <source>Warnings and safety information shown to the customer before the purchase. Required by the General Product Safety Regulation.</source>
+        <target>Upozornenia a informácie o bezpečnosti, ktoré zákazník vidí pred nákupom. Vyžaduje ich nariadenie o všeobecnej bezpečnosti výrobkov.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.manufacturer_override">
+        <source>Manufacturer (override)</source>
+        <target>Výrobca (iný ako v značke)</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.manufacturer_override_desc">
+        <source>Code of a company from the GPSR register. Empty means the brand decides.</source>
+        <target>Kód spoločnosti z registra GPSR. Prázdne pole znamená, že rozhoduje značka.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.responsible_override">
+        <source>Responsible operator (override)</source>
+        <target>Zodpovedná osoba (iná ako v značke)</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.responsible_override_desc">
+        <source>Code of a company from the GPSR register. Empty means the brand decides, and a manufacturer based in the EU takes the role itself.</source>
+        <target>Kód spoločnosti z registra GPSR. Prázdne pole znamená, že rozhoduje značka, a výrobca so sídlom v EÚ preberá túto úlohu sám.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.brand_manufacturer">
+        <source>Manufacturer for GPSR</source>
+        <target>Výrobca pre GPSR</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.brand_responsible">
+        <source>Responsible operator for GPSR</source>
+        <target>Zodpovedná osoba pre GPSR</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.brand_desc">
+        <source>Code of a company from the GPSR register. Products of this brand inherit it.</source>
+        <target>Kód spoločnosti z registra GPSR. Produkty tejto značky ho preberajú.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.not_set">
+        <source>Not set</source>
+        <target>Nenastavené</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.inherit">
+        <source>Inherit from the brand</source>
+        <target>Podľa značky</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.nav">
+        <source>Support</source>
+        <target>Podpora</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.kofi_title">
+        <source>Support Quince</source>
+        <target>Podporte Quince</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.kofi_text">
+        <source>Quince modules are free. If they are useful to you, support their development on Ko-fi.</source>
+        <target>Moduly Quince sú bezplatné. Ak sú pre vás užitočné, podporte ich vývoj na Ko-fi.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.kofi_button">
+        <source>Support on Ko-fi</source>
+        <target>Podporiť na Ko-fi</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.module_sub">
+        <source>You use %module% in your shop. Help us develop it.</source>
+        <target>Vo svojom obchode používate %module%. Pomôžte nám ho rozvíjať.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.module_text">
+        <source>Report a bug, describe what your shop is missing or share a remark on the module page on GitHub. %module% is part of Quince Project, a set of free modules for PrestaShop.</source>
+        <target>Nahláste chybu, opíšte, čo vo vašom obchode chýba, alebo sa podeľte o postreh na stránke modulu na GitHube. %module% je súčasťou Quince Project, sady bezplatných modulov pre PrestaShop.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.bug">
+        <source>Report a bug</source>
+        <target>Nahlásiť chybu</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.bug_text">
+        <source>Say what happened and how to repeat it. Give the versions of PrestaShop and the module.</source>
+        <target>Napíšte, čo sa stalo a ako to zopakovať. Uveďte verziu PrestaShopu a modulu.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.change">
+        <source>Suggest a change</source>
+        <target>Navrhnúť zmenu</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.change_text">
+        <source>Describe what you need and in what situation in your shop.</source>
+        <target>Opíšte, čo potrebujete a v akej situácii vo vašom obchode.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.remark">
+        <source>Share a remark</source>
+        <target>Podeliť sa o postreh</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.remark_text">
+        <source>What is unclear in the panel or in the module description.</source>
+        <target>Čo je nejasné v paneli alebo v popise modulu.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.report_github">
+        <source>Report on GitHub</source>
+        <target>Nahlásiť na GitHube</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.project_site">
+        <source>Project website</source>
+        <target>Webová stránka projektu</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

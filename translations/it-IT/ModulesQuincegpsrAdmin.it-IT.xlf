@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="it-IT" datatype="plaintext" original="ModulesQuincegpsrAdmin">
+    <body>
+      <trans-unit id="quince.gpsr.flash.code_and_name">
+        <source>A company needs at least a code and a name.</source>
+        <target>Un'azienda deve avere almeno un codice e un nome.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.no_electronic_address">
+        <source>Saved without an electronic address. GPSR requires an email or a contact form address for every company shown to customers.</source>
+        <target>Salvato senza un indirizzo elettronico. Il GPSR richiede un'e-mail o l'indirizzo di un modulo di contatto per ogni azienda mostrata ai clienti.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.saved">
+        <source>Saved.</source>
+        <target>Salvato.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.save_failed">
+        <source>Could not save the company.</source>
+        <target>Impossibile salvare l'azienda.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Token di sicurezza non valido, riprova.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.invalid_address">
+        <source>An invalid email or contact form address was not saved. The contact form address must start with http:// or https://.</source>
+        <target>Un'e-mail o un indirizzo del modulo di contatto non valido non è stato salvato. L'indirizzo del modulo di contatto deve iniziare con http:// o https://.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.delete_used">
+        <source>This company is used by %products% products and %brands% brands. Deleting it takes the responsible operator off every one of those product pages. Retiring it instead keeps the data where it already is.</source>
+        <target>Questa azienda è usata da prodotti (%products%) e marche (%brands%). Eliminarla rimuove l'operatore responsabile da tutte le relative pagine prodotto. Ritirarla invece lascia i dati dove sono.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.flash.deleted">
+        <source>Company deleted.</source>
+        <target>Azienda eliminata.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.used_by">
+        <source>Used by %products% products and %brands% brands. Every change here reaches their product pages.</source>
+        <target>Usata da prodotti (%products%) e marche (%brands%). Ogni modifica qui arriva alle loro pagine prodotto.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.delete_warning">
+        <source>Deleting takes the responsible operator off all of them. Retiring keeps the data where it already is.</source>
+        <target>L'eliminazione rimuove l'operatore responsabile da tutti questi. Il ritiro lascia i dati dove sono.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.intro">
+        <source>These data reach the customer on the product page of every product that points to this company. GPSR requires the name, the postal address and an electronic address.</source>
+        <target>Questi dati arrivano al cliente nella pagina di ogni prodotto che rimanda a questa azienda. Il GPSR richiede il nome, l'indirizzo postale e un indirizzo elettronico.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.new">
+        <source>New company</source>
+        <target>Nuova azienda</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.source">
+        <source>Came from: %source%</source>
+        <target>Proveniente da: %source%</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.new_desc">
+        <source>Manufacturer, importer, authorised representative or fulfilment service provider.</source>
+        <target>Fabbricante, importatore, rappresentante autorizzato o fornitore di servizi di logistica.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.code">
+        <source>Code</source>
+        <target>Codice</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.code_hint_edit">
+        <source>The code stays with the company for good: uploads from outside find it by this value.</source>
+        <target>Il codice resta all'azienda per sempre: i caricamenti dall'esterno la trovano tramite questo valore.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.code_hint_new">
+        <source>Identifies the company when data is uploaded from outside. It never changes, even when the name or the address does.</source>
+        <target>Identifica l'azienda quando i dati vengono caricati dall'esterno. Non cambia mai, nemmeno quando cambiano il nome o l'indirizzo.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.trade_name">
+        <source>Name or trade mark</source>
+        <target>Nome o marchio</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.trade_name_hint">
+        <source>What the customer sees on the product page.</source>
+        <target>Ciò che il cliente vede nella pagina prodotto.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.legal_name">
+        <source>Registered name</source>
+        <target>Ragione sociale</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.legal_name_hint">
+        <source>Only when it differs from the name above.</source>
+        <target>Solo se diversa dal nome qui sopra.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.tax_id">
+        <source>Tax number</source>
+        <target>Partita IVA</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.street">
+        <source>Street and number</source>
+        <target>Via e numero civico</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.postcode_city">
+        <source>Postcode and city</source>
+        <target>CAP e città</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.country">
+        <source>Country</source>
+        <target>Paese</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.country_hint">
+        <source>Two letters, as in DE or PL. A manufacturer based in the EU is the responsible operator by itself.</source>
+        <target>Due lettere, come DE o PL. Un fabbricante con sede nell'UE è da solo l'operatore responsabile.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.email">
+        <source>Email</source>
+        <target>E-mail</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.email_hint">
+        <source>Required by GPSR. A contact form address below does the same job.</source>
+        <target>Richiesta dal GPSR. Un indirizzo del modulo di contatto qui sotto svolge la stessa funzione.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.contact_url">
+        <source>Contact form address</source>
+        <target>Indirizzo del modulo di contatto</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.phone">
+        <source>Phone</source>
+        <target>Telefono</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.roles">
+        <source>Roles</source>
+        <target>Ruoli</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.roles_hint">
+        <source>A distributor can never be the responsible operator: selling goods already placed on the EU market does not make anyone one.</source>
+        <target>Un distributore non può mai essere l'operatore responsabile: vendere merci già immesse sul mercato dell'UE non rende nessuno tale.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.retired">
+        <source>Retired, do not offer in new assignments</source>
+        <target>Ritirata, non proporla nelle nuove assegnazioni</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.actions_info">
+        <source>Products and brands point to this company by its code.</source>
+        <target>Prodotti e marche rimandano a questa azienda tramite il suo codice.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.back_to_list">
+        <source>Back to the list</source>
+        <target>Torna all'elenco</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.delete_anyway">
+        <source>Delete anyway</source>
+        <target>Elimina comunque</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.delete">
+        <source>Delete</source>
+        <target>Elimina</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.form.save">
+        <source>Save</source>
+        <target>Salva</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.intro">
+        <source>Companies shown to customers under the General Product Safety Regulation: manufacturers, importers, authorised representatives. A product takes its company from its brand, unless it names its own.</source>
+        <target>Aziende mostrate ai clienti ai sensi del Regolamento sulla sicurezza generale dei prodotti: fabbricanti, importatori, rappresentanti autorizzati. Un prodotto prende l'azienda dalla sua marca, a meno che non ne indichi una propria.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.title">
+        <source>Company register</source>
+        <target>Registro aziende</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.last_upload">
+        <source>Last upload: %date%</source>
+        <target>Ultimo caricamento: %date%</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.desc">
+        <source>Entered in the shop or uploaded by an outside tool.</source>
+        <target>Inserita nel negozio o caricata da uno strumento esterno.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.search">
+        <source>Name, code or city</source>
+        <target>Nome, codice o città</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.add">
+        <source>Add company</source>
+        <target>Aggiungi azienda</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.no_match">
+        <source>No company matches “%phrase%”.</source>
+        <target>Nessuna azienda corrisponde a “%phrase%”.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.empty">
+        <source>No company yet. Add the manufacturer or importer here, then point products or brands at it.</source>
+        <target>Ancora nessuna azienda. Aggiungi qui il fabbricante o l'importatore, poi collegalo ai prodotti o alle marche.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.col.company">
+        <source>Company</source>
+        <target>Azienda</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.col.address">
+        <source>Address</source>
+        <target>Indirizzo</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.col.electronic">
+        <source>Electronic address</source>
+        <target>Indirizzo elettronico</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.manual">
+        <source>entered in the shop</source>
+        <target>inserita nel negozio</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.retired">
+        <source>retired</source>
+        <target>ritirata</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.no_role">
+        <source>No role</source>
+        <target>Nessun ruolo</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.missing">
+        <source>Missing</source>
+        <target>Mancante</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.edit">
+        <source>Edit</source>
+        <target>Modifica</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.list.pages">
+        <source>Page %page% of %pages% · %total% companies</source>
+        <target>Pagina %page% di %pages% · aziende: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.pager.back">
+        <source>Back</source>
+        <target>Indietro</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.pager.next">
+        <source>Next</source>
+        <target>Avanti</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_operator">
+        <source>No company at all</source>
+        <target>Nessuna azienda</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_eu_operator">
+        <source>Manufacturer outside the EU and no responsible operator named</source>
+        <target>Fabbricante extra UE e nessun operatore responsabile indicato</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_name">
+        <source>Company without a name</source>
+        <target>Azienda senza nome</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_address">
+        <source>Company without a full postal address</source>
+        <target>Azienda senza indirizzo postale completo</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.no_contact">
+        <source>Company without an email or a contact form address</source>
+        <target>Azienda senza e-mail né indirizzo del modulo di contatto</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.selected_incomplete">
+        <source>%incomplete% of %checked% selected products cannot show everything the General Product Safety Regulation asks for.</source>
+        <target>Prodotti selezionati che non possono mostrare tutto ciò che richiede il Regolamento sulla sicurezza generale dei prodotti: %incomplete% di %checked%.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.selected_complete">
+        <source>All %checked% selected products show a responsible operator with a full address and an electronic address.</source>
+        <target>Tutti i prodotti selezionati (%checked%) mostrano un operatore responsabile con indirizzo completo e indirizzo elettronico.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.shop_incomplete">
+        <source>%incomplete% of %checked% products on sale in %shop% cannot show everything the General Product Safety Regulation asks for.</source>
+        <target>Prodotti in vendita su %shop% che non possono mostrare tutto ciò che richiede il Regolamento sulla sicurezza generale dei prodotti: %incomplete% di %checked%.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.shop_complete">
+        <source>All %checked% products on sale in %shop% show a responsible operator with a full address and an electronic address.</source>
+        <target>Tutti i prodotti in vendita su %shop% (%checked%) mostrano un operatore responsabile con indirizzo completo e indirizzo elettronico.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.inactive_note">
+        <source>Products switched off are left out: they are not on offer, so article 19 does not apply to them.</source>
+        <target>I prodotti disattivati sono esclusi: non sono in offerta, quindi l'articolo 19 non si applica a loro.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.title">
+        <source>Products without GPSR data</source>
+        <target>Prodotti senza dati GPSR</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.desc">
+        <source>A missing safety text is not counted here: warnings belong to products that have them.</source>
+        <target>La mancanza di un testo sulla sicurezza non viene conteggiata qui: le avvertenze riguardano i prodotti che ne hanno.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.any_category">
+        <source>Any category</source>
+        <target>Qualsiasi categoria</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.any_brand">
+        <source>Any brand</source>
+        <target>Qualsiasi marca</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.search">
+        <source>Name or reference</source>
+        <target>Nome o riferimento</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.clear">
+        <source>Clear</source>
+        <target>Svuota</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.nothing">
+        <source>Nothing to fix here.</source>
+        <target>Niente da correggere qui.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.col.product">
+        <source>Product</source>
+        <target>Prodotto</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.col.manufacturer">
+        <source>Manufacturer</source>
+        <target>Fabbricante</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.col.responsible">
+        <source>Responsible operator</source>
+        <target>Operatore responsabile</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.col.missing">
+        <source>What is missing</source>
+        <target>Cosa manca</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.from_brand">
+        <source>set on the brand</source>
+        <target>impostato sulla marca</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.from_product">
+        <source>set on the product</source>
+        <target>impostato sul prodotto</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.open_product">
+        <source>Open product</source>
+        <target>Apri prodotto</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.audit.pages">
+        <source>Page %page% of %pages%</source>
+        <target>Pagina %page% di %pages%</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.name">
+        <source>Quince GPSR</source>
+        <target>Quince GPSR</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.desc">
+        <source>Product safety and the responsible economic operator on the product page, as the EU General Product Safety Regulation requires. Companies live in one register; products and brands point to them.</source>
+        <target>Sicurezza del prodotto e operatore economico responsabile nella pagina prodotto, come richiesto dal Regolamento UE sulla sicurezza generale dei prodotti. Le aziende stanno in un unico registro; prodotti e marche rimandano a esse.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.uninstall">
+        <source>Uninstalling deletes the company register, the safety texts and the assignments. Export them first if another tool does not hold them.</source>
+        <target>La disinstallazione elimina il registro aziende, i testi sulla sicurezza e le assegnazioni. Esportali prima, se non li conserva un altro strumento.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.label">
+        <source>Product safety</source>
+        <target>Sicurezza dei prodotti</target>
+      </trans-unit>
+      <!-- Role z Gpsr/Roles.php i zakładki z Ui/PanelNavigation.php: tłumaczone przez zmienną. -->
+      <trans-unit id="quince.gpsr.role.importer">
+        <source>Importer</source>
+        <target>Importer</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.role.authorised_representative">
+        <source>Authorised representative</source>
+        <target>Rappresentante autorizzato</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.role.fulfilment_service_provider">
+        <source>Fulfilment service provider</source>
+        <target>Fornitore di servizi di logistica</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.role.distributor">
+        <source>Distributor</source>
+        <target>Distributore</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.nav.products">
+        <source>Products without data</source>
+        <target>Prodotti senza dati</target>
+      </trans-unit>
+      <!-- Dodatkowe pola na karcie produktu i marki (quince_gpsr.php, Form/OrganizationChoiceType.php). -->
+      <trans-unit id="quince.gpsr.field.safety">
+        <source>Safety information</source>
+        <target>Informazioni sulla sicurezza</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.safety_desc">
+        <source>Warnings and safety information shown to the customer before the purchase. Required by the General Product Safety Regulation.</source>
+        <target>Avvertenze e informazioni sulla sicurezza mostrate al cliente prima dell'acquisto. Richieste dal Regolamento sulla sicurezza generale dei prodotti.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.manufacturer_override">
+        <source>Manufacturer (override)</source>
+        <target>Fabbricante (diverso dalla marca)</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.manufacturer_override_desc">
+        <source>Code of a company from the GPSR register. Empty means the brand decides.</source>
+        <target>Codice di un'azienda del registro GPSR. Vuoto significa che decide la marca.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.responsible_override">
+        <source>Responsible operator (override)</source>
+        <target>Operatore responsabile (diverso dalla marca)</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.responsible_override_desc">
+        <source>Code of a company from the GPSR register. Empty means the brand decides, and a manufacturer based in the EU takes the role itself.</source>
+        <target>Codice di un'azienda del registro GPSR. Vuoto significa che decide la marca, e un fabbricante con sede nell'UE assume il ruolo da solo.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.brand_manufacturer">
+        <source>Manufacturer for GPSR</source>
+        <target>Fabbricante per il GPSR</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.brand_responsible">
+        <source>Responsible operator for GPSR</source>
+        <target>Operatore responsabile per il GPSR</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.brand_desc">
+        <source>Code of a company from the GPSR register. Products of this brand inherit it.</source>
+        <target>Codice di un'azienda del registro GPSR. I prodotti di questa marca lo ereditano.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.not_set">
+        <source>Not set</source>
+        <target>Non impostato</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.field.inherit">
+        <source>Inherit from the brand</source>
+        <target>Eredita dalla marca</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.nav">
+        <source>Support</source>
+        <target>Supporto</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.kofi_title">
+        <source>Support Quince</source>
+        <target>Sostieni Quince</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.kofi_text">
+        <source>Quince modules are free. If they are useful to you, support their development on Ko-fi.</source>
+        <target>I moduli Quince sono gratuiti. Se ti sono utili, sostieni il loro sviluppo su Ko-fi.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.kofi_button">
+        <source>Support on Ko-fi</source>
+        <target>Sostieni su Ko-fi</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.module_sub">
+        <source>You use %module% in your shop. Help us develop it.</source>
+        <target>Usi %module% nel tuo negozio. Aiutaci a svilupparlo.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.module_text">
+        <source>Report a bug, describe what your shop is missing or share a remark on the module page on GitHub. %module% is part of Quince Project, a set of free modules for PrestaShop.</source>
+        <target>Segnala un bug, descrivi cosa manca al tuo negozio o condividi un'osservazione sulla pagina del modulo su GitHub. %module% fa parte di Quince Project, una raccolta di moduli gratuiti per PrestaShop.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.bug">
+        <source>Report a bug</source>
+        <target>Segnala un bug</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.bug_text">
+        <source>Say what happened and how to repeat it. Give the versions of PrestaShop and the module.</source>
+        <target>Descrivi cosa è successo e come riprodurlo. Indica le versioni di PrestaShop e del modulo.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.change">
+        <source>Suggest a change</source>
+        <target>Suggerisci una modifica</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.change_text">
+        <source>Describe what you need and in what situation in your shop.</source>
+        <target>Descrivi di cosa hai bisogno e in quale situazione del tuo negozio.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.remark">
+        <source>Share a remark</source>
+        <target>Condividi un'osservazione</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.remark_text">
+        <source>What is unclear in the panel or in the module description.</source>
+        <target>Cosa non è chiaro nel pannello o nella descrizione del modulo.</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.report_github">
+        <source>Report on GitHub</source>
+        <target>Segnala su GitHub</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.support.project_site">
+        <source>Project website</source>
+        <target>Sito del progetto</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

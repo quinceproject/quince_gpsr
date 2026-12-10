@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="lt-LT" datatype="plaintext" original="ModulesQuincegpsrShop">
+    <body>
+      <trans-unit id="quince.gpsr.shop.contact_form">
+        <source>Contact form</source>
+        <target>Kontaktų forma</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.shop.manufacturer_and_responsible">
+        <source>Manufacturer and responsible operator in the EU</source>
+        <target>Gamintojas ir atsakingas ekonominės veiklos vykdytojas ES</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.shop.manufacturer">
+        <source>Manufacturer</source>
+        <target>Gamintojas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.shop.responsible">
+        <source>Responsible operator in the EU</source>
+        <target>Atsakingas ekonominės veiklos vykdytojas ES</target>
+      </trans-unit>
+      <!-- Role z Gpsr/Roles.php: tłumaczone przez zmienną. -->
+      <trans-unit id="quince.gpsr.shop.role.importer">
+        <source>Importer</source>
+        <target>Importer</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.shop.role.authorised_representative">
+        <source>Authorised representative</source>
+        <target>Įgaliotasis atstovas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.shop.role.fulfilment_service_provider">
+        <source>Fulfilment service provider</source>
+        <target>Užsakymų įvykdymo paslaugų teikėjas</target>
+      </trans-unit>
+      <trans-unit id="quince.gpsr.shop.role.distributor">
+        <source>Distributor</source>
+        <target>Platintojas</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
