@@ -75,7 +75,7 @@ final class OrganizationsController extends PrestaShopAdminController
             'pages' => $stron,
             'roles' => $this->roleChoices(),
             'lastImport' => $this->rejestr->lastImport(),
-            'layoutTitle' => 'Product safety',
+            'layoutTitle' => $this->trans('Product safety', [], 'Modules.Quincegpsr.Admin'),
         ]);
     }
 
@@ -109,7 +109,7 @@ final class OrganizationsController extends PrestaShopAdminController
             'categories' => $this->categoryChoices($idLang),
             'brands' => $this->brandChoices(),
             'shopName' => (string) Context::getContext()->shop->name,
-            'layoutTitle' => 'Products without GPSR data',
+            'layoutTitle' => $this->trans('Products without GPSR data', [], 'Modules.Quincegpsr.Admin'),
         ]);
     }
 

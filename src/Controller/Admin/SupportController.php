@@ -39,7 +39,7 @@ final class SupportController extends PrestaShopAdminController
             'issues' => SupportLinks::ISSUES,
             'quinceTabs' => (new PanelNavigation())->items(),
             'quinceRoute' => 'quince_gpsr_support',
-            'layoutTitle' => 'Support',
+            'layoutTitle' => $this->trans('Support', [], 'Modules.Quincegpsr.Admin'),
         ]);
     }
 }
